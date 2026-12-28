@@ -36,7 +36,7 @@ Android developer in Shenzhen since 2016. I build with **Kotlin + Jetpack Compos
 
 </td>
 <td width="38%" align="center">
-  <img src="https://raw.githubusercontent.com/ldlywt/IdeaMemo/master/screenshots/promo/overview.png" alt="IdeaMemo overview" width="100%"/>
+  <img src="https://raw.githubusercontent.com/ldlywt/IdeaMemo/master/screenshots/promo/overview.jpg" alt="IdeaMemo overview" width="100%"/>
 </td>
 </tr>
 </table>
