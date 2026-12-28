@@ -1,40 +1,78 @@
-# ldlywt
-
 <p align="center">
-  <a href="https://juejin.cn/user/1978776659170446/posts"><img src="https://img.shields.io/badge/-掘金-1E80FF?style=for-the-badge&logo=juejin&logoColor=white"/></a>
+  <img src="./banner.svg" alt="I build Android apps that keep your data yours." width="100%"/>
 </p>
 
-## 👋 About Me
+<p align="center">
+  <a href="https://ldlywt.github.io/"><img src="https://img.shields.io/badge/Website-ldlywt.github.io-E0651A?style=for-the-badge" alt="Website"/></a>
+  <a href="https://juejin.cn/user/1978776659170446/posts"><img src="https://img.shields.io/badge/-掘金-1E80FF?style=for-the-badge&logo=juejin&logoColor=white" alt="掘金"/></a>
+  <a href="https://ko-fi.com/ldlywt"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/></a>
+</p>
 
-I'm a developer based in ShenZhen, building on the Android ecosystem since 2016. My work centers on Kotlin, Jetpack Compose, and clean architecture patterns. I focus on practical tooling — from lightweight network abstractions to native HTTP handling in C — and maintain several open-source projects that reflect a builder's mindset: high commit activity, minimal overhead, and a preference for shipping working code over extensive issue tracking.
+Android developer in Shenzhen since 2016. I build with **Kotlin + Jetpack Compose**, and I care about one thing most: **your data stays in your hands** — local-first, no ads, no account, export anytime.
 
-- **Active in**: Kotlin, Android, Jetpack Compose, MVVM, architecture components
-- **Recent focus**: notes-app, compose, coroutines, CameraX, Flutter exploration
-- **Dominant mode**: Builder — 100% commits, 0% PR/issue/review noise
-- **Member since**: 2016
+> 欲买桂花同载酒，终不似，少年游。
 
-> *欲买桂花同载酒，终不似，少年游。*
+---
+
+## 💡 Featured — IdeaMemo
+
+<table>
+<tr>
+<td width="62%">
+
+### [IdeaMemo](https://github.com/ldlywt/IdeaMemo) — lightweight card notes, data in your own hands
+
+![Stars](https://img.shields.io/github/stars/ldlywt/IdeaMemo?style=flat-square&color=E0651A)
+![Release](https://img.shields.io/github/v/release/ldlywt/IdeaMemo?style=flat-square&color=F59E0B)
+![License](https://img.shields.io/github/license/ldlywt/IdeaMemo?style=flat-square&color=E0651A)
+
+- 💬 **Chat-style quick capture** — type like chatting, notes become cards; images ride above the input and send together with text
+- 🤖 **AI that reads your notes** — AI Insight, a letter to your past-year self, weekly summaries, tag cleanup (bring your own key, stored only on-device)
+- 🏷️ **#tags + full-text search**, calendar heatmap, random stroll, gallery
+- 🔒 **Local-first & private** — biometric lock, WebDAV / S3 sync & backup, Markdown / TXT / HTML import & export
+- 🎙️ Voice notes, floating quick-note ball, rendered Markdown editing (source stays `.md`)
+
+**[⬇ Google Play](https://play.google.com/store/apps/details?id=com.ldlywt.note)** · **[⬇ GitHub APK](https://github.com/ldlywt/IdeaMemo/releases/latest)** · **[🌐 Website](https://ldlywt.github.io/)**
+
+</td>
+<td width="38%" align="center">
+  <img src="https://raw.githubusercontent.com/ldlywt/IdeaMemo/master/screenshots/promo/overview.png" alt="IdeaMemo overview" width="100%"/>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🧰 Tech Stack
 
-### Languages
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Coroutines](https://img.shields.io/badge/-Coroutines-E0651A?style=for-the-badge&logo=kotlin&logoColor=white)
+![MVVM](https://img.shields.io/badge/-MVVM-F59E0B?style=for-the-badge)
 
-### Android & Frameworks
-![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Material Design](https://img.shields.io/badge/-Material%20Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
+---
 
-### Architecture & Tools
-![MVVM](https://img.shields.io/badge/-MVVM-FF6F00?style=for-the-badge)
-![Coroutines](https://img.shields.io/badge/-Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Retrofit](https://img.shields.io/badge/-Retrofit-48B983?style=for-the-badge&logo=square&logoColor=white)
+## 🔨 Now
+
+- 🚧 **IdeaMemo next version** — chat-style home, AI hub (Insight / letter to yourself), free AI channel, Kindling Plan, global motion design
+- 🖥️ **IdeaMemo for Windows** — Compose Multiplatform desktop build, phone ↔ desktop sync via WebDAV / S3
+- 📦 Shipping small, useful Android tools — builder mode: working code over noise
+
+---
+
+## ⭐ More Projects
+
+| Project | What it is | Stars |
+|---|---|---|
+| [FastJetpack](https://github.com/ldlywt/FastJetpack) | Lightweight network request encapsulation with Kotlin, coroutines & Retrofit | ![Stars](https://img.shields.io/github/stars/ldlywt/FastJetpack?style=flat-square&color=E0651A) |
+| [JniHttp](https://github.com/ldlywt/JniHttp) | NDK: HTTP requests & JSON parsing in the C layer | ![Stars](https://img.shields.io/github/stars/ldlywt/JniHttp?style=flat-square&color=E0651A) |
+| [AndroidAdvance](https://github.com/ldlywt/AndroidAdvance) | Android advanced topics & practice | ![Stars](https://img.shields.io/github/stars/ldlywt/AndroidAdvance?style=flat-square&color=E0651A) |
+| [MyCameraX](https://github.com/ldlywt/MyCameraX) | CameraX practice | ![Stars](https://img.shields.io/github/stars/ldlywt/MyCameraX?style=flat-square&color=E0651A) |
 
 ---
 
@@ -45,36 +83,6 @@ I'm a developer based in ShenZhen, building on the Android ecosystem since 2016.
   <img width="48%" src="https://readme.u14.app/api/github/top-langs?userId=yaMdfFh6L30KxMlSRwg8EHbrWIu0tB80" alt="Top Languages" />
 </p>
 
----
-
-## ⭐ Top Repositories
-
-### [IdeaMemo](https://github.com/ldlywt/IdeaMemo)
-![Stars](https://img.shields.io/github/stars/ldlywt/IdeaMemo?style=flat-square&color=58A6FF)
-> A beautiful memo app written with Jetpack Compose. Open-source Android flash note app.
-
-### [FastJetpack](https://github.com/ldlywt/FastJetpack)
-![Stars](https://img.shields.io/github/stars/ldlywt/FastJetpack?style=flat-square&color=58A6FF)
-> An easy, simple and lightweight network request encapsulation based on Kotlin, coroutines and Retrofit.
-
-### [JniHttp](https://github.com/ldlywt/JniHttp)
-![Stars](https://img.shields.io/github/stars/ldlywt/JniHttp?style=flat-square&color=58A6FF)
-> NDK development: request network and parse JSON in C layer. Blog available.
-
----
-
-## 📈 Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ldlywt&theme=tokyo-night" alt="Contribution Graph" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ldlywt&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ldlywt&style=flat-square&color=58A6FF" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=ldlywt&style=flat-square&color=E0651A" alt="Profile views" />
 </p>
