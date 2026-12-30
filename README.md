@@ -41,6 +41,18 @@ Android developer in Shenzhen since 2016. I build with **Kotlin + Jetpack Compos
 </tr>
 </table>
 
+## 🚌 Featured — HKBus
+
+### [HKBus](https://github.com/ldlywt/HkBus) — Hong Kong bus / MTR / minibus arrival times, free & open source
+
+![Stars](https://img.shields.io/github/stars/ldlywt/HkBus?style=flat-square&color=E0651A)
+![License](https://img.shields.io/github/license/ldlywt/HkBus?style=flat-square&color=E0651A)
+
+- 🚌 **Real-time ETAs** — KMB, Citybus, Lantau Bus, green minibuses, MTR, Light Rail, MTR Bus & ferries, with nearby stops sorted by fastest arrival
+- 🌏 **Trilingual** — 简体中文 / 繁體中文 / English, built with **Kotlin + Jetpack Compose**
+- ⭐ **Favorites by boarding stop**, liquid-glass bottom bar, journey planner with transfers, service notices & weather warnings
+- 🔓 **Free & open source (GPL-3.0)** — a Compose rewrite of [hk-independent-bus-eta](https://github.com/hkbus/hk-independent-bus-eta), data from data.gov.hk open data
+
 ---
 
 ## 🧰 Tech Stack
